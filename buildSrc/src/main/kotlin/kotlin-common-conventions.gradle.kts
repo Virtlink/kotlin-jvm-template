@@ -23,7 +23,7 @@ tasks.test {
 }
 
 kotlin {
-    jvmToolchain(21) // LTS
+    jvmToolchain(25) // LTS
 }
 
 configure<JavaPluginExtension> {
