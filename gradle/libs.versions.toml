@@ -8,7 +8,7 @@ nexuspublish                    = "2.0.0"           # https://github.com/gradle-
 dependencycheck                 = "13.1.0"          # https://github.com/dependency-check/dependency-check-gradle
 
 # Testing
-kotest                          = "6.2.7"           # https://kotest.io/ (https://github.com/kotest/kotest)
+kotest                          = "6.3.0"           # https://kotest.io/ (https://github.com/kotest/kotest)
 
 
 [plugins]
